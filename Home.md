@@ -1,16 +1,16 @@
 Welcome to the DATA-Science-Project wiki!
 
 
-# Project name: 
-# Team info: 
+##Project name: 
+## Team info: 
 Kanharatana Huot (Khuot@angelo.edu) 
 Anaomy Somoll (Asomoll@angelo.edu)
-# Project Repo: GitHub repo address
-# Project description:
+## Project Repo: GitHub repo address
+## Project description:
 
 This project aims to analyze and predict the growth of electric vehicle (EV) adoption and identify areas that may need additional EV charging infrastructure. As more people switch from traditional gasoline-powered vehicles to electric vehicles, communities need to understand where EV adoption is increasing and whether the existing charging infrastructure can support future demand. Using data on EV registrations, charging stations, and population or economic factors, we will explore patterns and relationships that may influence EV adoption. We will apply data science and machine learning techniques to predict future EV adoption, classify areas based on their level of EV adoption, group areas with similar characteristics, and identify areas that may have a high need for additional charging stations. The goal of this project is to provide useful information that could help communities, businesses, and policymakers make better decisions about EV infrastructure planning and future transportation needs.
 
-# Project details: 
+## Project details: 
 The datasets will be combined based on common information such as location, county/region, and time period. We will clean and preprocess the data, explore relationships between EV adoption and population or economic factors, and apply different machine learning techniques to address the project goals.
 
 **Learning Tasks / To-Do:**
