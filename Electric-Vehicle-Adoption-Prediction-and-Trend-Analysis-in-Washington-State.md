@@ -99,8 +99,8 @@ Our team plans to use three electric vehicle datasets from Data.gov to analyze a
 7. Evaluate predictions using appropriate metrics such as MAE, RMSE, accuracy, F1-score, and silhouette score.
 8. Compare results and summarize findings about EV adoption across Washington State.
 
-### References
-Related Research (Google Scholar)
+### References: Related Research (Google Scholar)
+
 Voinea, G.-D., Gîrbacia, F., Duguleană, M., & Postelnicu, C.-C. (2025). Planning future EV charging infrastructure by forecasting spatio-temporal adoption trends across heterogeneous user segments. Information, 16(11), 933.[ https://doi.org/10.3390/info16110933](https://doi.org/10.3390/info16110933)
 
 Li, S., Tong, L., Xing, J., & Zhou, Y. (2017). The market for electric vehicles: Indirect network effects and policy design. Journal of the Association of Environmental and Resource Economists, 4(1), 89–133.[ https://doi.org/10.1086/689702](https://doi.org/10.1086/689702)
