@@ -2,7 +2,9 @@ Welcome to the DATA-Science-Project wiki!
 
 
 # Project name: 
-# Team info: Kanharatana Huot (Khuot@angelo.edu) and Anaomy Somoll (Asomoll@angelo.edu)
+# Team info: 
+Kanharatana Huot (Khuot@angelo.edu) 
+Anaomy Somoll (Asomoll@angelo.edu)
 # Project Repo: GitHub repo address
 # Project description:
 
