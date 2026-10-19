@@ -78,15 +78,15 @@ Our team plans to use three electric vehicle datasets from Data.gov to analyze a
 
 ### Planned Learning Tasks
 
-1. **Regression — Predict Future EV Registrations:** Use historical monthly registration data to predict future EV registration counts in Washington counties using linear regression or random forest regression.
+1. **Regression: Predict Future EV Registrations:** Use historical monthly registration data to predict future EV registration counts in Washington counties using linear regression or random forest regression.
 
-2. **Classification — Predict EV Adoption Growth:** Categorize counties into low, medium, and high EV growth groups and train classification models to predict their future growth categories.
+2. **Classification: Predict EV Adoption Growth:** Categorize counties into low, medium, and high EV growth groups and train classification models to predict their future growth categories.
 
-3. **Clustering — Group Similar Counties:** Apply K-means clustering to group counties based on similarities in EV registration counts, growth rates, and adoption patterns.
+3. **Clustering: Group Similar Counties:** Apply K-means clustering to group counties based on similarities in EV registration counts, growth rates, and adoption patterns.
 
-4. **Classification — Predict Electric Vehicle Type:** Use vehicle characteristics, such as model year and electric range, to predict whether a vehicle is a Battery Electric Vehicle (BEV) or Plug-in Hybrid Electric Vehicle (PHEV).
+4. **Classification: Predict Electric Vehicle Type:** Use vehicle characteristics, such as model year and electric range, to predict whether a vehicle is a Battery Electric Vehicle (BEV) or Plug-in Hybrid Electric Vehicle (PHEV).
 
-5. **Regression — Forecast EV Registration Activity:** Analyze historical title and registration transactions to predict future monthly EV registration transaction volumes.
+5. **Regression: Forecast EV Registration Activity:** Analyze historical title and registration transactions to predict future monthly EV registration transaction volumes.
 
 ### Planned Workflow
 
