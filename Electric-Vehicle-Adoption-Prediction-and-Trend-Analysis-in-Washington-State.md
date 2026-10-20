@@ -19,14 +19,14 @@ Our team will examine historical EV registrations, vehicle characteristics, and 
 
 **Purpose:** This dataset provides historical monthly vehicle registration counts across Washington State counties. We will use it to analyze EV adoption trends and predict future registrations.
 
-**Size:** Approximately 34,000+ rows and 10 columns in a previously published version. The current size needs to be verified.
+**Size:** Approximately 34,000+ rows and 10 columns.
 
 **Features and Data Types:**
 - Date: Date/time — Registration reporting period.
-- County: Categorical (nominal) — County name.
-- Vehicle Primary Use: Categorical (nominal) — Passenger or truck classification.
-- EV registration counts: Numeric (integer) — Number of registered electric vehicles.
-- Total vehicle counts: Numeric (integer) — Number of registered vehicles.
+- County: Categorical — County name.
+- Vehicle Primary Use: Categorical — Passenger or truck classification.
+- EV registration counts: Numeric — Number of registered electric vehicles.
+- Total vehicle counts: Numeric — Number of registered vehicles.
 
 **Potential Challenges:** Differences in registration counts between counties, missing values, and preparing historical data for prediction.
 
@@ -38,7 +38,7 @@ Our team will examine historical EV registrations, vehicle characteristics, and 
 
 **Purpose:** This dataset provides information about electric vehicles currently registered in Washington State. It will help us analyze vehicle characteristics and distinguish between battery electric and plug-in hybrid vehicles.
 
-**Size:** Approximately 300,000 rows and 16 columns (subject to verification).
+**Size:** Approximately 300,000 rows and 16 columns.
 
 **Features and Data Types:**
 - County and City: Categorical (nominal)
@@ -62,8 +62,8 @@ Our team will examine historical EV registrations, vehicle characteristics, and 
 
 **Features and Data Types:**
 - Transaction Date: Date/time
-- Transaction Type: Categorical (nominal)
-- Make and Model: Categorical (nominal)
+- Transaction Type: Categorical
+- Make and Model: Categorica
 - Model Year: Numeric (integer)
 - Electric Vehicle Type: Categorical
 - New or Used Vehicle: Categorical (binary)
