@@ -5,9 +5,9 @@ Project Title: **Electric Vehicle Adoption Prediction and Trend Analysis in Wash
 **Project Repo:** DATA-Science-Project
 
 **Project description:**
-The goal of this project is to analyze and predict electric vehicle (EV) adoption trends across Washington State using publicly available datasets from Data.gov. As electric vehicles become more widely used, understanding their growth patterns can help identify which counties are experiencing increasing EV adoption and which areas may experience higher demand in the future.
+This project aims at studying and predicting electric vehicles' adoption trends in the state of Washington using the open data sources that can be found on Data.gov. With increased adoption of electric vehicles, it becomes important to know how they develop in terms of growth and predict which counties have increasing trends and where the demand will increase in the future.
 
-Our team will examine historical EV registrations, vehicle characteristics, and registration activity to identify patterns and predict future trends. Using machine learning techniques such as regression, classification, and clustering, we aim to forecast EV registration counts, categorize counties by adoption growth, and group areas with similar characteristics. The results may provide useful insights for transportation planners, policymakers, and researchers interested in the future of electric vehicle adoption.
+Our team will work with historic data on electric vehicles' registrations, vehicle features, and registration activity in order to identify trends and predict future adoption trends. By applying machine learning algorithms like regression, classification, and clustering, we will try to make forecasts on EV registration numbers, classify counties based on growth and similarities in other features.
 
 **Datasets:**
 
