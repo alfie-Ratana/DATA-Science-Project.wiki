@@ -74,7 +74,7 @@ Our team will work with historic data on electric vehicles' registrations, vehic
 
 ### Project Details and Learning Tasks
 
-Our team plans to use three electric vehicle datasets from Data.gov to analyze and predict EV adoption trends across Washington State. We will clean and prepare the data using Python and pandas, then apply machine learning algorithms to identify patterns and make predictions. Our primary objective is to forecast EV registrations across counties, while also exploring vehicle characteristics and historical registration activity.
+For this project, our group will be utilizing three datasets from Data.gov related to electric vehicles to predict trends associated with electric vehicle adoption in Washington State. We will clean and prepare the datasets using Python and the pandas module, followed by applying machine learning techniques to make some predictions. The main goal is to predict the trend of EVs by county.
 
 ### Planned Learning Tasks
 
