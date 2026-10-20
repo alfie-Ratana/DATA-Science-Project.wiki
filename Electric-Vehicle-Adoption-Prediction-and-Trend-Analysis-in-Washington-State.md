@@ -2,7 +2,7 @@ Project Title: **Electric Vehicle Adoption Prediction and Trend Analysis in Wash
 
 **Team 8**: Kanharatana Huot (Khuot@angelo.edu) and Anaomy Somoll (Asomoll@angelo.edu)
 
-**Project Repo:** DATA-Science-Project
+**Project Repo:** https://github.com/alfie-Ratana/DATA-Science-Project
 
 **Project description:**
 This project aims at studying and predicting electric vehicles' adoption trends in the state of Washington using the open data sources that can be found on Data.gov. With increased adoption of electric vehicles, it becomes important to know how they develop in terms of growth and predict which counties have increasing trends and where the demand will increase in the future.
@@ -63,7 +63,7 @@ Our team will work with historic data on electric vehicles' registrations, vehic
 **Features and Data Types:**
 - Transaction Date: Date/time
 - Transaction Type: Categorical
-- Make and Model: Categorica
+- Make and Model: Categorical
 - Model Year: Numeric (integer)
 - Electric Vehicle Type: Categorical
 - New or Used Vehicle: Categorical (binary)
@@ -105,4 +105,4 @@ Voinea, G.-D., Gîrbacia, F., Duguleană, M., & Postelnicu, C.-C. (2025). Planni
 
 Li, S., Tong, L., Xing, J., & Zhou, Y. (2017). The market for electric vehicles: Indirect network effects and policy design. Journal of the Association of Environmental and Resource Economists, 4(1), 89–133.[ https://doi.org/10.1086/689702](https://doi.org/10.1086/689702)
 
-Zhou, Y. (2018). Technology adoption and critical mass: The case of the U.S. electric vehicle market. The Journal of Industrial Economics, 66(2), 423–480.[ https://doi.org/10.1111/joie.12176](https://doi.org/10.1111/joie.12176)
+Zhou, Y., & Li, S. (2018). Technology adoption and critical mass: The case of the U.S. electric vehicle market. The Journal of Industrial Economics, 66(2), 423–480. https://doi.org/10.1111/joie.12176
